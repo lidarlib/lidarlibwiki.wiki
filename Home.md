@@ -29,16 +29,16 @@ For more detailed information regarding the download and setup of the library pl
 
 The following functions are included in the library. For more information regarding the tools see the detailed documentation for each function.
 
-- [LAS Clip](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Clip)
-- [LAS2Grid](https://github.com/lidarlib/gpulidarproj/wiki/LAS2Grid)
-- [LAS Grid Contour](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Grid-Contour)
-- [LAS Density](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Density)
-- [LAS Duplicate](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Duplicate)
-- [LAS Ground](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Ground)
-- [LAS Height](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Height)
-- [LAS Slope/Aspect](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Slope-Aspect)
-- [LAS Statistics](https://github.com/lidarlib/gpulidarproj/wiki/LAS-Statistics)
-- [LAS2TIN](https://github.com/lidarlib/gpulidarproj/wiki/LAS2TIN) . The triangulation function is based on the core function [gdel3D ](http://www.comp.nus.edu.sg/~tants/gdel3d.html).
+- [LAS Clip](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Clip)
+- [LAS2Grid](https://github.com/lidarlib/lidarlibwiki/wiki/LAS2Grid)
+- [LAS Grid Contour](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Grid-Contour)
+- [LAS Density](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Density)
+- [LAS Duplicate](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Duplicate)
+- [LAS Ground](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Ground)
+- [LAS Height](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Height)
+- [LAS Slope/Aspect](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Slope-Aspect)
+- [LAS Statistics](https://github.com/lidarlib/lidarlibwiki/wiki/LAS-Statistics)
+- [LAS2TIN](https://github.com/lidarlib/lidarlibwiki/wiki/LAS2TIN) . The triangulation function is based on the core function [gdel3D ](http://www.comp.nus.edu.sg/~tants/gdel3d.html).
 
 ## Contributors
 
